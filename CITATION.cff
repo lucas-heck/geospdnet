@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use GeoSPDNet, please cite the manuscript described below."
+title: "GeoSPDNet: A Deep Riemannian Network for Modeling the Temporal Evolution of EEG Signals"
+type: software
+authors:
+  - family-names: "dos Santos"
+    given-names: Lucas Heck
+  - family-names: Fantinato
+    given-names: Denis Gustavo
+repository-code: https://github.com/lucas-heck/geospdnet
+license: BSD-3-Clause
+preferred-citation:
+  type: unpublished
+  title: "GeoSPDNet: A Deep Riemannian Network for Modeling the Temporal Evolution of EEG Signals"
+  authors:
+    - family-names: "dos Santos"
+      given-names: Lucas Heck
+    - family-names: Fantinato
+      given-names: Denis Gustavo
+  year: 2026

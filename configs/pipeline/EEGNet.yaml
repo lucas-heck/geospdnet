@@ -1,0 +1,17 @@
+# @package _global_
+model:
+  _target_: braindecode.models.EEGNet
+  n_chans: ${dataset.n_chans}
+  n_outputs: ${dataset.n_classes}
+  n_times: ${dataset.n_times}
+  F1: 8
+  D: 2
+  F2: null
+  kernel_length: 64
+  depthwise_kernel_length: 16
+  pool1_kernel_size: 4
+  pool2_kernel_size: 8
+  drop_prob: 0.25
+  final_conv_length: auto
+model_name: EEGNet
+device: cuda

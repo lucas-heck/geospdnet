@@ -1,0 +1,7 @@
+# @package _global_
+defaults:
+- /ablations/default
+- _self_
+model:
+  branches: [transition, local]
+condition: no_global

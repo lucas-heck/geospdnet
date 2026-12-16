@@ -1,0 +1,31 @@
+defaults:
+- _self_
+- dataset: BNCI2014-001
+- pipeline: GeoSPDNet
+- evaluation: cross_session
+- override hydra/job_logging: stdout
+
+training:
+  epochs: 100
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.001
+  gradient_clip: 1.0
+  scheduler_min_lr: 0.0001
+
+seeds: [1, 42, 93]
+subjects: all
+cuda_graph: false
+deterministic: true
+num_threads: 2
+cache_path: ${oc.env:GEOSPDNET_CACHE,${hydra:runtime.cwd}/data/cache}
+condition: null
+output_dir: outputs
+hydra:
+  output_subdir: null
+  job:
+    chdir: false
+  run:
+    dir: ${output_dir}
+  sweep:
+    dir: ${output_dir}/multirun/${now:%Y%m%d_%H%M%S}

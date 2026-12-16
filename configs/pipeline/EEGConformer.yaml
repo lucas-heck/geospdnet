@@ -1,0 +1,17 @@
+# @package _global_
+model:
+  _target_: braindecode.models.EEGConformer
+  n_chans: ${dataset.n_chans}
+  n_outputs: ${dataset.n_classes}
+  n_times: ${dataset.n_times}
+  n_filters_time: 40
+  filter_time_length: 25
+  pool_time_length: 75
+  pool_time_stride: 15
+  drop_prob: 0.5
+  num_layers: 6
+  num_heads: 10
+  att_drop_prob: 0.5
+  final_fc_length: auto
+model_name: EEGConformer
+device: cuda

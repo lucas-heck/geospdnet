@@ -1,0 +1,24 @@
+dataset_name: Shin2017A
+moabb_class: Shin2017A
+moabb_kwargs:
+  accept: ${oc.decode:${oc.env:GEOSPDNET_ACCEPT_SHIN,true}}
+n_chans: ${len:${.channels}}
+n_classes: ${len:${.events}}
+channels: [AFp1, AFp2, AFF1h, AFF2h, AFF5h, AFF6h, F3, F4, F7, F8, FCC3h, FCC4h, FCC5h, FCC6h, T7, T8, Cz, CCP3h, CCP4h, CCP5h, CCP6h, Pz, P3, P4, P7, P8, PPO1h, PPO2h, POO1, POO2]
+sessions:
+- 0imagery
+- 2imagery
+- 4imagery
+train_sessions:
+- 0imagery
+- 2imagery
+test_sessions:
+- 4imagery
+native_sfreq: 200
+sfreq: 250
+tmin: 0.0
+tmax: 10
+n_times: 2500
+fmin: 4.0
+fmax: 32.0
+events: [left_hand, right_hand]

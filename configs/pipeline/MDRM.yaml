@@ -1,0 +1,13 @@
+# @package _global_
+model:
+  _target_: sklearn.pipeline.make_pipeline
+  _args_:
+  - _target_: pyriemann.estimation.Covariances
+    estimator: oas
+  - _target_: pyriemann.classification.MDM
+    metric: riemann
+    n_jobs: 1
+model_name: MDRM
+device: cpu
+training:
+  method: classical

@@ -1,0 +1,15 @@
+# @package _global_
+model:
+  _target_: spd_learn.models.EEGSPDNet
+  n_chans: ${dataset.n_chans}
+  n_outputs: ${dataset.n_classes}
+  n_filters: 8
+  bimap_sizes:
+  - 2
+  - 3
+  filter_time_length: 25
+  final_layer_drop_prob: 0.0
+  spd_drop_prob: 0.0
+  spd_drop_scaling: true
+model_name: EEGSPDNet
+device: cuda

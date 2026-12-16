@@ -1,0 +1,18 @@
+# @package _global_
+model:
+  _target_: src.models.GeoSPDNet
+  n_chans: ${dataset.n_chans}
+  n_outputs: ${dataset.n_classes}
+  n_times: ${dataset.n_times}
+  n_filters: 5
+  branches:
+  - global
+  - transition
+  - local
+  filter_time_length: 50
+  local_window_samples: 100
+  k: 8
+  final_layer_drop_prob: 0.2
+  threshold: 0.001
+model_name: GeoSPDNet
+device: cuda

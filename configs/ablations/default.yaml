@@ -1,0 +1,6 @@
+# @package _global_
+defaults:
+- override /dataset: BNCI2014-001
+- override /pipeline: GeoSPDNet
+- override /evaluation: cross_session
+- _self_

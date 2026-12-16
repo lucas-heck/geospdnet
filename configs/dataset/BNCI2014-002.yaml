@@ -1,0 +1,18 @@
+dataset_name: BNCI2014-002
+moabb_class: BNCI2014_002
+moabb_kwargs: {}
+n_chans: ${len:${.channels}}
+n_classes: ${len:${.events}}
+channels: [FC3, FC1, FCz, FC2, FC4, C3, C1, Cz, C2, C4, CP3, CP1, CPz, CP2, CP4]
+sessions:
+- '0'
+train_sessions: null
+test_sessions: null
+native_sfreq: 512
+sfreq: 250
+tmin: 0.0
+tmax: 5
+n_times: 1250
+fmin: 4.0
+fmax: 32.0
+events: [right_hand, feet]
